@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies & TV shows</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="./index.css" rel="stylesheet" />
+    <link href="./assets/logo.png" rel="icon" type="image/png"/>
+</head>
+<body>
+    <div class="main__view bg__pattern_3">
+        <div class="d-flex p-2">
+            <div id="watchGuideCard" class="card bg__pattern_1 p-3 text-start w-100">
+                <div class="d-flex align-items-center justify-content-between">
+                    <h5 class="text-white fw-bold fs-5">▪ ▫ <b class="fs-1 fw-bold text-primary">C</b>opy Link of Any TV Show or Movie From <a href="https://www.imdb.com/" 
+                        target="_blank" class="text-decoration-underline">imbd.com</a> and enjoy ▫ ▪</h5>
+                    <button id="closeBtn" title="Hide" onclick="closeCard()"  class="btn btn-secondary"><i class="bi bi-eye-slash"></i></button>
+                </div>
+         
+
+            
+                <div class="d-flex mb-3">
+                    <div>
+                        <label class="fw-semibold text-white fs-6">TV Show <i class="bi bi-tv"></i></label>
+                        <div class="row gap-2 position-relative">
+                            <input id="linkInput" type="text" class="input__text my-2 col-6" placeholder="Enter TV Show Link"/>
+                        
+                            <input id="seasonInput" type="text" class="input__text my-2 col-2" placeholder="Season"/>
+                            <input id="episodeInput" type="text" class="input__text my-2 col-2" placeholder="Episode"/>
+                            <button onclick="getIdFromTvShow()" class="btn btn-primary col-3">Submit</button>
+                        </div>
+                    </div>
+
+  
+                </div>
+               <div id="messageTv" class="fs-5"></div>
+
+
+                <div class="d-flex my-xxl-3">
+                    <div>
+                        <label class="fw-semibold text-white fs-6">Movie <i class="bi bi-film"></i></label>
+                        <div class="d-flex align-items-center gap-2 position-relative">
+                            <input id="linkInput2" type="text" class="input__text my-2 col-12" placeholder="Enter Movie Link"/>
+                            <span id="clearInput2" class="fs-3 text-danger"><i class="bi bi-x-circle"></i></span>
+                            <button onclick="getIdFromLinkMovie()" class="btn btn-primary col-4">Submit</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="messageMovie" class="fs-5"></div>
+
+                <div class="d-grid mt-3 ">
+                    <button class="btn btn-warning fw-bolder d-block mb-2" onclick="loadVideo()">▪ Start TV Show ▪<i class="bi bi-play"></i></button>
+                </div>
+                <div class="d-grid">
+                    <button class="btn btn-warning fw-bolder d-block mb-2" onclick="loadVideoMovie()">▪ Start Movie ▪<i class="bi bi-play"></i></button>
+                </div>
+                
+            </div>
+            <button id="showGuideBtn" onclick="showGuide()" class="text-secondary btn bg-transparent">Show Guide <i class="bi bi-eye"></i></button>
+        </div>
+
+        <iframe id="videoFrame"
+        src="https://vaplayer.ru/embed/movie/ttw26657236?skin=cinematic&color=ff0000"
+        width="100%"
+        height="600"
+        frameborder="0"
+        allowfullscreen
+        disableremoteplayback
+        webkitallowfullscreen="true"
+        allow="autoplay; encrypted-media; picture-in-picture"
+        eferrerpolicy="no-referrer"
+        ></iframe>
+        <div class="p-3">
+            <div class="d-flex align-items-center gap-2">
+                <button class="text-secondary btn bg-transparent" id="showLogsBtn"></button>
+                <button class="text-secondary btn bg-transparent" onclick="clearLogs()">Clear Logs</button>
+                <img height="80" width="80" class="ms-auto" src="./assets/logo.png"/>
+            </div>
+            <div class="d-block text-start" id="linkLogsDisplay" style="width: 100vw; height: 20em; overflow-y: scroll;">
+
+            </div>
+        </div>
+</div>
+</body>
+</html>
+<script src="./index.js" defer></script>

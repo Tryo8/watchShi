@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+
+*{
+    font-family: "Bricolage Grotesque", sans-serif !important;
+    &:focus{
+        outline: 4px solid #2eff1bd0 !important;
+    }
+}
+
+i{
+    margin-left: 3px;
+    margin-right: 3px;
+}
+
+.btn{
+    border-radius: 0 !important;
+    padding: .8em 1em;
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px) scale(0.2, 0.2);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1, 1);
+    }
+}
+
+.alert{
+    border-radius: 0 !important;
+    max-width: content;
+    font-weight: 600;
+    animation: fadeIn 0.5s ease-in-out 1;
+}
+.alert-danger{
+    border-left: 5px solid red;
+}
+.alert-success{
+    border-left: 5px solid green;
+}
+.main__view{
+    min-height: 100vh;
+}
+
+.text__main{
+    color: rgb(108, 0, 224);
+}
+
+ol li::marker{
+    color: red;
+}
+
+.row{
+    margin-left: 5px !important;
+}
+
+dialog {
+    border: 2px solid rgba(54, 54, 54, 0.408);
+    border-radius: 2em;
+    position: relative;
+    background-color: transparent;
+    width: min(95%, 400px);
+    padding: 1.2em;
+    background-color: white;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    &::backdrop {
+        background: rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(4px);
+    }
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+
+dialog[open] {
+  animation: fade-in .2s ease;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.openTop{
+    margin: 1rem auto auto auto;
+    align-self: flex-start;
+}
+
+
+@keyframes fade-in-top {
+  from { opacity: 0; transform: translateY(-22px); }
+  to   { opacity: 1; transform: translateY(200px); }
+}
+
+::backdrop {
+  background-color: rgba(0, 0, 0, 0.477);
+}
+
+.input__text{
+    display: grid;
+    transition: all 0.2s ease-in-out;
+    padding: .8em 3em 0.8em 0.5em;
+    border: none;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #393939;
+    box-shadow: 3px 3px 10px #1b1b1b11;
+    caret-color: #393939;
+    border-radius: 0 !important;
+    &::placeholder{
+        font-size: 1em;
+        color: rgb(170, 170, 170);
+    }
+    
+}
+#clearInput {
+    position: absolute;
+    left: 44%;
+    top: 26%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 3;
+}
+
+#clearInput2 {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 3;
+}
+
+.bg__pattern_1{
+    background: 
+    radial-gradient(circle at 50% 50%, rgba(255, 0, 255, 0.08) 0%, transparent 45%),
+    radial-gradient(circle at 50% 50%, rgba(0, 255, 255, 0.08) 10%, transparent 55%),
+    radial-gradient(circle at 50% 50%, #111 0%, #1a1a1a 100%);
+
+    box-shadow: inset 0 0 60px rgba(255, 255, 255, 0.3),
+    inset 20px 0 80px rgba(255, 0, 255, 0.2),
+    inset -20px 0 80px rgba(0, 255, 255, 0.2),
+    inset 20px 0 300px rgba(255, 0, 255, 0.1),
+    inset -20px 0 300px rgba(0, 255, 255, 0.1),
+    0 0 50px rgba(255, 255, 255, 0.1),
+    -10px 0 80px rgba(255, 0, 255, 0.1),
+    10px 0 80px rgba(0, 255, 255, 0.1);
+    filter: contrast(1.05) brightness(1.05) blur(0px);
+}
+
+.bg__pattern_2{
+    background: 
+    radial-gradient(ellipse 70% 55% at 50% 50%, rgba(255, 20, 147, 0.15), transparent 50%),
+    radial-gradient(ellipse 160% 130% at 10% 10%, rgba(0, 255, 255, 0.12), transparent 60%),
+    radial-gradient(ellipse 160% 130% at 90% 90%, rgba(138, 43, 226, 0.18), transparent 65%),
+    radial-gradient(ellipse 110% 50% at 80% 30%, rgba(255, 215, 0, 0.08), transparent 40%),
+    #000000
+}
+
+.bg__pattern_3{
+    background: 
+    radial-gradient(ellipse 110% 70% at 25% 80%, rgba(147, 51, 234, 0.12), transparent 55%),
+    radial-gradient(ellipse 130% 60% at 75% 15%, rgba(59, 130, 246, 0.10), transparent 65%),
+    radial-gradient(ellipse 80% 90% at 20% 30%, rgba(236, 72, 153, 0.14), transparent 50%),
+    radial-gradient(ellipse 100% 40% at 60% 70%, rgba(16, 185, 129, 0.08), transparent 45%),
+    #000000
+}
+
+.fade-in-anim{
+    animation: fadeIn 1s infinite;
+
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+@media (max-width: 767px) {
+    *{
+        font-size: clamp(1em, 12px, 11px);
+    }
+}
