@@ -188,4 +188,7 @@ dialog[open] {
     *{
         font-size: clamp(1em, 12px, 11px);
     }
+    .input__text{
+        font-size: 0.8em;
+    }
 }
