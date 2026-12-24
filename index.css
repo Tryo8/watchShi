@@ -5,6 +5,7 @@
     &:focus{
         outline: 4px solid #2eff1bd0 !important;
     }
+    outline: 1px solid red;
 }
 
 i{
@@ -14,7 +15,7 @@ i{
 
 .btn{
     border-radius: 0 !important;
-    padding: .8em 1em;
+    padding: 0.8em 0.8em !important;
 }
 @keyframes fadeIn {
     from {
@@ -51,9 +52,6 @@ ol li::marker{
     color: red;
 }
 
-.row{
-    margin-left: 5px !important;
-}
 
 dialog {
     border: 2px solid rgba(54, 54, 54, 0.408);
@@ -102,7 +100,7 @@ dialog[open] {
 .input__text{
     display: grid;
     transition: all 0.2s ease-in-out;
-    padding: .8em 3em 0.8em 0.5em;
+    padding: .8em 1em;
     border: none;
     font-size: 1rem;
     font-weight: 500;
@@ -189,6 +187,12 @@ dialog[open] {
         font-size: clamp(1em, 12px, 11px);
     }
     .input__text{
-        font-size: 0.8em;
+        font-size: 0.8em !important;
+    }
+    .btn{
+        font-size: 0.8em !important;
+    }
+    .alert{
+        font-size: 0.7em !important;
     }
 }
