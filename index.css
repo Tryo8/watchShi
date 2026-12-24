@@ -5,7 +5,6 @@
     &:focus{
         outline: 4px solid #2eff1bd0 !important;
     }
-    outline: 1px solid red;
 }
 
 i{
