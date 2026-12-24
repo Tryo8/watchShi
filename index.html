@@ -14,43 +14,42 @@
         <div class="d-flex p-2">
             <div id="watchGuideCard" class="card bg__pattern_1 p-3 text-start w-100">
                 <div class="d-flex align-items-center justify-content-between">
-                    <h5 class="text-white fw-bold fs-5">▪ ▫ <b class="fs-1 fw-bold text-primary">C</b>opy Link of Any TV Show or Movie From <a href="https://www.imdb.com/" 
-                        target="_blank" class="text-decoration-underline">imbd.com</a> and enjoy ▫ ▪</h5>
+                    <h5 class="text-white fw-bold fs-6"><b class="fs-1 fw-bold text-primary">C</b>opy Link of Any TV Show or Movie From <a href="https://www.imdb.com/" 
+                        target="_blank" class="text-decoration-underline">imbd.com</a> and enjoy</h5>
                     <button id="closeBtn" title="Hide" onclick="closeCard()"  class="btn btn-secondary"><i class="bi bi-eye-slash"></i></button>
                 </div>
          
 
             
-                <div class="d-flex mb-3">
-                    <div>
-                        <label class="fw-semibold text-white fs-6">TV Show <i class="bi bi-tv"></i></label>
-                        <div class="row gap-2 position-relative">
-                            <input id="linkInput" type="text" class="input__text my-2 col-6" placeholder="Enter TV Show Link"/>
-                        
-                            <input id="seasonInput" type="text" class="input__text my-2 col-2" placeholder="Season"/>
-                            <input id="episodeInput" type="text" class="input__text my-2 col-2" placeholder="Episode"/>
-                            <button onclick="getIdFromTvShow()" class="btn btn-primary col-3">Submit</button>
-                        </div>
+                <div class="mb-3">
+               
+                    <label class="fw-semibold text-white fs-6">TV Show <i class="bi bi-tv"></i></label>
+                    <div class="row g-2 mt-1 position-relative align-items-center">
+                        <input id="linkInput" type="text" class="input__text m-1 col-5 col-md-5 col-sm-6 col-lg-4" placeholder="Enter TV Show Link"/>
+                        <input id="seasonInput" type="text" class="input__text m-1 col-3 col-md-2 col-sm-2 col-lg-2" placeholder="Season"/>
+                        <input id="episodeInput" type="text" class="input__text m-1 col-3 col-md-2 col-sm-2 col-lg-2" placeholder="Episode"/>
+                        <button onclick="getIdFromTvShow()" class="btn m-0 m-1 btn-primary col-4 col-md-2 col-sm-2 col-lg-1">Submit</button>
                     </div>
+                 
 
   
                 </div>
                <div id="messageTv" class="fs-5"></div>
 
 
-                <div class="d-flex my-xxl-3">
-                    <div>
-                        <label class="fw-semibold text-white fs-6">Movie <i class="bi bi-film"></i></label>
-                        <div class="row">
-                            <div class="position-relative p-0 m-0">
-                                <input id="linkInput2" type="text" class="input__text my-2 col-12" placeholder="Enter Movie Link"/>
+                <div class="my-3">
+                    <label class="fw-semibold text-white fs-6">Movie <i class="bi bi-film"></i></label>
+
+                    <div class="row g-2 mt-1 align-items-center">
+                        <div class="position-relative col-11 col-md-6 col-lg-5">
+                            <input style="padding: .8em 3em .8em .5em;" id="linkInput2" type="text" class="input__text w-100" placeholder="Enter Movie Link" />
                             <span id="clearInput2" class="fs-3 text-danger"><i class="bi bi-x-circle"></i></span>
-                            </div>
-                            <button onclick="getIdFromLinkMovie()" class="btn btn-primary col-6 ">Submit</button>
+                        </div>
+                        <div class="col-4 col-md-2 col-sm-2 col-lg-1">
+                            <button onclick="getIdFromLinkMovie()" class="btn btn-primary w-100">Submit</button>
                         </div>
                     </div>
                 </div>
-
                 <div id="messageMovie" class="fs-5"></div>
 
                 <div class="d-grid mt-3 ">
@@ -81,7 +80,7 @@
                 <button class="text-secondary btn bg-transparent" onclick="clearLogs()">Clear Logs</button>
                 <img height="80" width="80" class="ms-auto" src="./assets/logo.png"/>
             </div>
-            <div class="d-block text-start" id="linkLogsDisplay" style="width: 100vw; height: 20em; overflow-y: scroll;">
+            <div class="d-block text-start" id="linkLogsDisplay" style="width: 70vw; height: 20em; overflow-y: scroll;">
 
             </div>
         </div>
